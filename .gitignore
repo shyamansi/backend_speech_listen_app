@@ -1,0 +1,50 @@
+# === Rails ===
+*.rbc
+.rspec
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# Ignore database config
+/config/database.yml
+
+# Ignore credentials
+/config/master.key
+/config/credentials.yml.enc
+
+# Ignore pids and sockets
+/tmp/pids/*
+/tmp/sockets/*
+
+# Ignore local environment files
+.env
+.env.*
+!.env.example
+
+# Ignore bundler vendor dir
+/vendor/bundle
+
+# Ignore SQLite (if present)
+*.sqlite3
+*.sqlite3-journal
+
+# Byebug
+.byebug_history
+
+# Coverage reports
+coverage/
+spec/tmp
+spec/examples.txt
+
+# Ignore editor files
+.idea/
+.vscode/
+*.swp
+
+# macOS
+.DS_Store
+
+# OS generated
+Thumbs.db
+ehthumbs.db
